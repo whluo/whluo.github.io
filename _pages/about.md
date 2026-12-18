@@ -64,7 +64,8 @@ redirect_from:
 
 
 # Updates
-
+- 2026/12: &nbsp; Recent acceptance: 8 ICLR.
+- 2026/12: &nbsp; I will serve as Area Chair for ACM Multimedia 2027.
 - 2026/11: &nbsp; I will serve as Senior Area Chair (SAC) for ICML 2027.
 - 2026/10: &nbsp; Recent acceptance: IJCV and TIP.
 - 2026/10: &nbsp; I will give a talk in [NSFC-RGC Forum for Young Scholars: Image and Video Enhancement and Intelligent Recognition](https://mp.weixin.qq.com/s/rREYy99fExgZvoHR7NMCWA).
@@ -75,8 +76,7 @@ redirect_from:
 - 2026/06: &nbsp; Five papers are  accepted by ECCV 2026.
 - 2026/06: &nbsp; We are organizing a special issue "Generative Models for Computer Vision" in Pattern Recognition, see the [CFP](https://www.sciencedirect.com/special-issue/334131/generative-models-for-computer-vision).
 - 2026/05: &nbsp; A joint work with Sun Yat-sen University Cancer Center is accepted by Nature Communications.
-- 2026/05: &nbsp; Received IEEE Signal Processing Society Outstanding Editorial Board Member Award for my service to IEEE Signal Processing Letters as Senior Area Editor. 
-- 2026/05: &nbsp; DiNa-LRM is accepted by ICML 2026.
+
 
 
 
@@ -90,6 +90,8 @@ redirect_from:
 <a onclick="toggleList()" id='more'>Show more</a>
 <div id="hiddenList" style="display:none;">
   {% capture hidden_list %}
+  - 2026/05: &nbsp; Received IEEE Signal Processing Society Outstanding Editorial Board Member Award for my service to IEEE Signal Processing Letters as Senior Area Editor. 
+  - 2026/05: &nbsp; DiNa-LRM is accepted by ICML 2026.
   - 2026/03: &nbsp; I will give a talk in Chinese Congress on Image and Graphics 2026 (中国图像图形大会): [低质量视觉处理与质量评价论坛](https://ccig.csig.org.cn/2026/11493/list.html).
   - 2026/03: &nbsp; I will serve as Senior Area Chair for NeurIPS 2026 and Area Chair for ACCV 2026.
   - 2026/02: &nbsp; I will serve as Area Chair for ACM Multimedia 2026.
@@ -252,11 +254,60 @@ function toggleList() {
 
     <tr>
       <td style="padding-top: 10px; padding-bottom: 10px;width:35%;vertical-align:middle;text-align:center">
+        <img src='../assets/multimedia/normguard.png' style="max-width: 100%; width: 100%;">
+      </td>
+      <td style="padding:20px;width:65%;vertical-align:middle;text-align:justify">
+        <papertitle>NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning</papertitle>,
+                  <br>Tianlin Pan, Lianyu Pang, Cheng Da, Huan Yang, Changqian Yu, Kun Gai, Wenhan Luo,<br>
+                  <i>International Conference on Learning Representations (ICLR), 2027.</i>
+                  <br>
+                  [<a href="https://arxiv.org/abs/2606.27771" target="_blank">arXiv</a>]
+                  [<a href="" target="_blank">Project Page</a>]
+                  [<a href="" target="_blank">Code</a>]           
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding-top: 10px; padding-bottom: 10px;width:35%;vertical-align:middle;text-align:center">
+        <img src='../assets/multimedia/domainshuttle.gif' style="max-width: 100%; width: 100%;">
+      </td>
+      <td style="padding:20px;width:65%;vertical-align:middle;text-align:justify">
+        <papertitle>DomainShuttle: Toward Generalizable Cross-Domain Subject-driven Video Generation</papertitle>,
+                  <br>Nan Chen, Yiyang Cai, Rongchang Xie, Junwen Pan, Cheng Chen, Weinan Jia, Zhuowei Chen, Chang Liu, Zhenbang Sun, Wenhan Luo,<br>
+                  <i>International Conference on Learning Representations (ICLR), 2027.</i>
+                  <br>
+                  [<a href="https://arxiv.org/abs/2606.26058" target="_blank">arXiv</a>]
+                  [<a href="https://cn-makers.github.io/DomainShuttle/" target="_blank">Project Page</a>]
+                  [<a href="https://github.com/HKUST-C4G/DomainShuttle" target="_blank">Code</a>]
+                  <img alt="GitHub stars" style="vertical-align:middle" src="https://img.shields.io/github/stars/HKUST-C4G/DomainShuttle?style=social">         
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding-top: 10px; padding-bottom: 10px;width:35%;vertical-align:middle;text-align:center">
+        <img src='../assets/multimedia/oHC.png' style="max-width: 100%; width: 100%;">
+      </td>
+      <td style="padding:20px;width:65%;vertical-align:middle;text-align:justify">
+        <papertitle>oHC: Orthogonal Hyper-Connections on SO(4) via Quaternions</papertitle>,
+                  <br>Haoqiang Guo, Xuyi Chen, Bo Ke, Yishu Lei, Ziyang Xu, Shikun Feng, Hanchao Yu, Wenhan Luo,<br>
+                  <i>International Conference on Learning Representations (ICLR), 2027.</i>
+                  <br>
+                  [<a href="https://arxiv.org/abs/2609.02672" target="_blank">arXiv</a>]
+                  [<a href="" target="_blank">Project Page</a>]
+                  [<a href="" target="_blank">Code</a>]          
+      </td>
+    </tr>
+
+
+
+
+    <tr>
+      <td style="padding-top: 10px; padding-bottom: 10px;width:35%;vertical-align:middle;text-align:center">
         <img src='../assets/multimedia/materialplus_tpami2026.png' style="max-width: 100%; width: 100%;">
       </td>
       <td style="padding:20px;width:65%;vertical-align:middle;text-align:justify">
         <papertitle>MaterialMVP++: High-quality Material Generation with Neural Bump Estimation via Multi-view PBR Diffusion</papertitle>,
-                  <br>Zebin He*, Mingxin Yang*, Shuhui Yang, Zeqiang Lai, Xiangyu Yue, Chunchao Guo, Wenhan Luo,<br>
+                  <br>Zebin He, Mingxin Yang, Shuhui Yang, Zeqiang Lai, Xiangyu Yue, Chunchao Guo, Wenhan Luo,<br>
                   <i>IEEE Trans. on Pattern Analysis and Machine Intelligence (TPAMI), to appear.</i>
                   <br>
       </td>
@@ -278,53 +329,6 @@ function toggleList() {
       </td>
     </tr>
 
-
-    <tr>
-      <td style="padding-top: 10px; padding-bottom: 10px;width:35%;vertical-align:middle;text-align:center">
-        <img src='../assets/multimedia/oHC.png' style="max-width: 100%; width: 100%;">
-      </td>
-      <td style="padding:20px;width:65%;vertical-align:middle;text-align:justify">
-        <papertitle>oHC: Orthogonal Hyper-Connections on SO(4) via Quaternions</papertitle>,
-                  <br>Haoqiang Guo, Xuyi Chen, Bo Ke, Yishu Lei, Ziyang Xu, Shikun Feng, Ximen, Wenhan Luo,<br>
-                  <i>arXiv:2609.02672.</i>
-                  <br>
-                  [<a href="https://arxiv.org/abs/2609.02672" target="_blank">arXiv</a>]
-                  [<a href="" target="_blank">Project Page</a>]
-                  [<a href="" target="_blank">Code</a>]          
-      </td>
-    </tr>
-
-
-    <tr>
-      <td style="padding-top: 10px; padding-bottom: 10px;width:35%;vertical-align:middle;text-align:center">
-        <img src='../assets/multimedia/normguard.png' style="max-width: 100%; width: 100%;">
-      </td>
-      <td style="padding:20px;width:65%;vertical-align:middle;text-align:justify">
-        <papertitle>NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning</papertitle>,
-                  <br>Tianlin Pan*, Lianyu Pang*, Cheng Da, Huan Yang, Changqian Yu, Kun Gai, Wenhan Luo,<br>
-                  <i>arXiv:2606.27771.</i>
-                  <br>
-                  [<a href="https://arxiv.org/abs/2606.27771" target="_blank">arXiv</a>]
-                  [<a href="" target="_blank">Project Page</a>]
-                  [<a href="" target="_blank">Code</a>]           
-      </td>
-    </tr>
-
-    <tr>
-      <td style="padding-top: 10px; padding-bottom: 10px;width:35%;vertical-align:middle;text-align:center">
-        <img src='../assets/multimedia/domainshuttle.gif' style="max-width: 100%; width: 100%;">
-      </td>
-      <td style="padding:20px;width:65%;vertical-align:middle;text-align:justify">
-        <papertitle>DomainShuttle: Freeform Open Domain Subject-driven Text-to-video Generation</papertitle>,
-                  <br>Nan Chen, Yiyang Cai, Rongchang Xie, Junwen Pan, Cheng Chen, Weinan Jia, Zhuowei Chen, Wen Zhou, Zhenbang Sun, Wenhan Luo,<br>
-                  <i>arXiv:2606.26058.</i>
-                  <br>
-                  [<a href="https://arxiv.org/abs/2606.26058" target="_blank">arXiv</a>]
-                  [<a href="https://cn-makers.github.io/DomainShuttle/" target="_blank">Project Page</a>]
-                  [<a href="https://github.com/HKUST-C4G/DomainShuttle" target="_blank">Code</a>]
-                  <img alt="GitHub stars" style="vertical-align:middle" src="https://img.shields.io/github/stars/HKUST-C4G/DomainShuttle?style=social">         
-      </td>
-    </tr>
 
     <tr>
       <td style="padding-top: 10px; padding-bottom: 10px;width:35%;vertical-align:middle;text-align:center">
@@ -350,7 +354,7 @@ function toggleList() {
       </td>
       <td style="padding:20px;width:65%;vertical-align:middle;text-align:justify">
         <papertitle>ROAR-3D: Routing Arbitrary Views for High-Fidelity 3D Generation</papertitle>,
-                  <br>Hanxiao Sun*, Mingxin Yang*, Shuhui Yang, Zebin He, Xintong Han, Hongbo Fu, Chunchao Guo, Wenhan Luo,<br>
+                  <br>Hanxiao Sun, Mingxin Yang, Shuhui Yang, Zebin He, Xintong Han, Hongbo Fu, Chunchao Guo, Wenhan Luo,<br>
                   <i>European Conference on Computer Vision (ECCV), 2026.</i>
                   <br>
                   [<a href="https://arxiv.org/abs/2605.21121" target="_blank">arXiv</a>]
@@ -369,7 +373,7 @@ function toggleList() {
       </td>
       <td style="padding:20px;width:65%;vertical-align:middle;text-align:justify">
         <papertitle>MaskAlign: Token-Subset Representation Alignment for Efficient Diffusion Training</papertitle>,
-                  <br>Lianyu Pang*, Tianlin Pan*, Cheng Da, Changqian Yu, Huan Yang, Kun Gai, Song Guo, Wenhan Luo,<br>
+                  <br>Lianyu Pang, Tianlin Pan, Cheng Da, Changqian Yu, Huan Yang, Kun Gai, Song Guo, Wenhan Luo,<br>
                   <i>arXiv:2606.08788.</i>
                   <br>
                   [<a href="https://arxiv.org/abs/2606.08788" target="_blank">arXiv</a>]
