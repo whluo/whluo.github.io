@@ -57,8 +57,8 @@ redirect_from:
 <img src="../assets/logos/GD_logo.png"  width="85" hspace="10"/>
 <img src="../assets/logos/SZ_logo.jpeg"  width="85" hspace="10"/>
 <img src="../assets/logos/QDBST.png" width="85" hspace="10"/>
-<img src="../assets/logos/TencentVideo_logo.png"  width="90" hspace="10"/>
-<img src="../assets/logos/Tencent_Game_logo.png" width="90" />
+<img src="../assets/logos/TencentVideo_logo.png"  width="100" hspace="10"/>
+<img src="../assets/logos/Tencent_Game_logo.png" width="110" />
 <br>
 
 </p>
